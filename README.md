@@ -18,6 +18,7 @@ you, a little sarcastically, how long it waited while you were gone.
 ## Support
 
 [![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/M7W22C5JNI)
+[![Buy me a coffee](https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=&slug=aayusharyaiam&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff)](https://buymeacoffee.com/aayusharyaiam)
 
 ## Run from source
 

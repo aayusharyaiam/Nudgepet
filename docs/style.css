@@ -31,4 +31,4 @@ textarea{min-height:160px;resize:vertical}
 button.button{border:0;cursor:pointer;font:inherit;font-weight:600;justify-self:start;margin:0}button:disabled{opacity:.6}
 .trap{position:absolute;left:-9999px}
 #status.ok{color:var(--brand)}#status.bad{color:#d1365a}
-.support{display:flex;justify-content:center;margin-top:48px}
+.support{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:16px;margin-top:48px}
