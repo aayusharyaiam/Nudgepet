@@ -1,0 +1,12 @@
+{
+  "name": "nudgepet-reports",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test handler.test.mjs"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1188.0",
+    "pg": "^8.23.1"
+  }
+}
