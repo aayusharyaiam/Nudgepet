@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'self'; img-src 'self' file:; media-src 'self' file:">
+<title>My Pet</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 14px/1.5 system-ui, sans-serif; margin: 0; padding: 20px; }
+  section { border-top: 1px solid #8884; padding: 14px 0; }
+  h2 { font-size: 15px; margin: 0 0 8px; }
+  button, input { font: inherit; }
+  .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin: 6px 0; }
+  .hint { opacity: .7; font-size: 12px; margin: 4px 0; }
+  pre { white-space: pre-wrap; background: #8882; padding: 10px; border-radius: 8px; font-size: 12px; }
+  #status { position: sticky; bottom: 0; background: Canvas; padding: 8px 0; min-height: 1.5em; }
+  progress { width: 100%; }
+  .pets button { display: flex; flex-direction: column; align-items: center; width: 108px; padding: 6px; }
+  .pets img { width: 80px; height: 80px; }
+</style>
+</head>
+<body>
+<section>
+  <h2>Name</h2>
+  <div class="row"><input id="petName" maxlength="24" placeholder="Name your pet"><button id="saveName">Save</button></div>
+</section>
+<section>
+  <h2>Choose a pet</h2>
+  <div class="row pets">
+    <button data-pet="mochi-cat"><img src="../../themes/mochi-cat/assets/idle.svg" alt="">Mochi</button>
+    <button data-pet="biscuit-dog"><img src="../../themes/biscuit-dog/assets/idle.svg" alt="">Biscuit</button>
+    <button data-pet="side-eye-shiba"><img src="../../themes/side-eye-shiba/assets/idle.svg" alt="">Side-Eye</button>
+    <button data-pet="teary-cat"><img src="../../themes/teary-cat/assets/idle.svg" alt="">Teary Cat</button>
+  </div>
+  <p class="hint">Drag it anywhere. Click it, double-click it, or leave it alone and watch its face.</p>
+</section>
+<section>
+  <h2>Voice</h2>
+  <div class="row"><b>Female</b><button data-preview="female">Preview</button><button data-voice="female">Use this</button><span id="female"></span></div>
+  <div class="row"><b>Male</b><button data-preview="male">Preview</button><button data-voice="male">Use this</button><span id="male"></span></div>
+  <progress id="progress" max="100" value="0" hidden></progress>
+  <p class="hint">Only the voice you choose is downloaded (about 115 MB) and the other is removed.<br>
+  Female: LJSpeech, public domain. Male: Ryan (RyanSpeech), CC BY-NC-SA 4.0, non-commercial use only.</p>
+  <label class="row"><input id="speak" type="checkbox"> Speak out loud</label>
+</section>
+<section>
+  <h2>Away time</h2>
+  <label class="row">Treat me as away after <input id="idleMinutes" type="number" min="1" max="60" style="width:5em"> minutes</label>
+</section>
+<section>
+  <h2>Connect your agents</h2>
+  <div id="agents"></div>
+  <p class="hint">Connecting adds a small hook to that agent's settings. Restart the agent afterwards.</p>
+</section>
+<section>
+  <h2>Other agents</h2>
+  <label class="row"><input id="watchNotifications" type="checkbox"> Watch desktop notifications for approval requests (Antigravity and other apps)</label>
+  <label class="row"><input id="guessStalls" type="checkbox"> Warn me when Cursor might be waiting</label>
+  <div class="row">Browser extension (Claude, ChatGPT, Gemini): <button id="copyToken">Copy pairing code</button></div>
+  <p class="hint">Only approval requests from agent apps are kept. Other notifications are ignored.</p>
+</section>
+<section>
+  <h2>About you</h2>
+  <p class="hint">Copy the prompt, give it to your AI agent, check the file it makes, then add it here. It stays on this computer.</p>
+  <div class="row"><button id="copyPrompt">Copy prompt</button><input id="profile" type="file" accept=".md,text/markdown,text/plain"><button id="removeProfile">Remove</button></div>
+  <pre id="profileView" hidden></pre>
+</section>
+<div class="row"><button id="test">Test an announcement</button></div>
+<div id="status" role="status"></div>
+<script src="panel.js"></script>
+</body>
+</html>
