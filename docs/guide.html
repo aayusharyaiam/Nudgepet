@@ -40,10 +40,11 @@ cd Nudgepet/packaging/arch &amp;&amp; makepkg -si</code></pre>
 <li><h2>Desktop apps and browsers</h2>
 <img class="shot" src="img/panel-others.png" alt="Notification watching, Cursor guess and pairing code">
 <p>For Claude, ChatGPT and Gemini on the web, add the extension. Until it is in the stores:</p>
-<ol><li>Download <a href="https://github.com/aayusharyaiam/Nudgepet/archive/refs/heads/main.zip">the code</a> and unzip it.</li>
-<li>Chrome, Brave or Edge: open <code>chrome://extensions</code>, turn on <b>Developer mode</b>, press <b>Load unpacked</b> and pick the <code>extension</code> folder.</li>
-<li>Firefox: open <code>about:debugging</code>, press <b>Load Temporary Add-on</b> and pick <code>extension/manifest.json</code>. Allow it on the three sites.</li>
-<li>In <b>My Pet</b> press <b>Copy pairing code</b>, paste it into the extension and save.</li></ol></li>
+<ol><li>Download the zip for your browser: <a href="https://github.com/aayusharyaiam/Nudgepet/releases/download/v0.1.0/nudgepet-extension-chromium-0.1.0.zip">Chrome, Brave or Edge</a> or <a href="https://github.com/aayusharyaiam/Nudgepet/releases/download/v0.1.0/nudgepet-extension-firefox-0.1.0.zip">Firefox</a>. Unzip it into a folder you will keep.</li>
+<li>Chrome, Brave or Edge: open <code>chrome://extensions</code>, turn on <b>Developer mode</b>, press <b>Load unpacked</b> and pick that folder. Do not move or delete the folder afterwards.</li>
+<li>Firefox: open <code>about:debugging</code>, choose <b>This Firefox</b>, press <b>Load Temporary Add-on</b> and pick <code>manifest.json</code> in that folder. Allow it on the three sites. Firefox removes it when you close the browser, so load it again next time.</li>
+<li>In <b>My Pet</b> press <b>Copy pairing code</b>. Click the extension's icon in the browser toolbar, paste the code and save.</li></ol>
+<p>The extension is new and has not been tried on the live Claude, ChatGPT and Gemini sites yet, so check it with one real approval request before you rely on it.</p></li>
 <li><h2>Make it personal</h2>
 <p>Press <b>Copy prompt</b>, paste it into your AI agent, read the file it writes, then add it here.</p>
 <img class="shot" src="img/panel-about.png" alt="The About you section with a profile loaded"></li>
