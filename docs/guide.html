@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beginner's guide: Nudgepet</title>
+<meta name="description" content="Nudgepet is a free desktop pet that speaks up when an AI agent needs your permission.">
+<link rel="icon" href="img/logo.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap"><img src="img/logo.svg" alt=""><b>Nudgepet</b>
+<a href="index.html">Home</a><a href="guide.html">Beginner's guide</a><a href="privacy.html">Privacy</a><a href="https://github.com/aayusharyaiam/Nudgepet">GitHub</a></header>
+<main class="wrap">
+
+<h1>Beginner's guide</h1>
+<p class="lead">From download to your first nudge in about five minutes.</p>
+<ol class="steps">
+<li><h2 id="windows">Install on Windows</h2>
+<p>Download <code>Nudgepet-Setup-…-x64.exe</code> from the <a href="https://github.com/aayusharyaiam/Nudgepet/releases">releases page</a> and run it. The installer is not code-signed, so Windows may show "Windows protected your PC". Choose <b>More info</b>, then <b>Run anyway</b>, only if you downloaded it from that page.</p></li>
+<li><h2 id="linux">Or install on Linux</h2>
+<p>Any distribution, no root needed:</p>
+<pre><code>curl -fsSL https://raw.githubusercontent.com/aayusharyaiam/Nudgepet/main/install.sh | sh</code></pre>
+<p>Ubuntu, Debian and Mint, with the downloaded file:</p>
+<pre><code>sudo apt install ./Nudgepet-*-amd64.deb</code></pre>
+<p>Arch and its relatives:</p>
+<pre><code>git clone https://github.com/aayusharyaiam/Nudgepet.git
+cd Nudgepet/packaging/arch &amp;&amp; makepkg -si</code></pre>
+<p>On Wayland, also install <code>swayidle</code> so the pet notices when you come back. <code>speech-dispatcher</code> and <code>espeak-ng</code> give a backup voice.</p>
+<p class="note">Remove the one-line install with <code>sh install.sh uninstall</code>.</p></li>
+<li><h2>Choose your pet</h2>
+<p>The <b>My Pet</b> window opens on first start. Later, right-click the pet and choose <b>My Pet…</b></p>
+<img class="shot" src="img/panel-pets.png" alt="Choose a pet: Mochi, Biscuit, Side-Eye or Teary Cat"></li>
+<li><h2>Choose a voice</h2>
+<p>Press <b>Preview</b>, then <b>Use this</b>. Only that voice is downloaded, about 115 MB. The male voice is for non-commercial use only.</p>
+<img class="shot" src="img/panel-voice.png" alt="Female and male voices with Preview and Use this buttons"></li>
+<li><h2>Connect your agents</h2>
+<p>Claude Code and Codex are ready. Press <b>Connect</b> for the others, then restart that agent.</p>
+<img class="shot" src="img/panel-connect.png" alt="Connect buttons for each agent"></li>
+<li><h2>Desktop apps and browsers</h2>
+<img class="shot" src="img/panel-others.png" alt="Notification watching, Cursor guess and pairing code">
+<p>For Claude, ChatGPT and Gemini on the web, add the extension. Until it is in the stores:</p>
+<ol><li>Download <a href="https://github.com/aayusharyaiam/Nudgepet/archive/refs/heads/main.zip">the code</a> and unzip it.</li>
+<li>Chrome, Brave or Edge: open <code>chrome://extensions</code>, turn on <b>Developer mode</b>, press <b>Load unpacked</b> and pick the <code>extension</code> folder.</li>
+<li>Firefox: open <code>about:debugging</code>, press <b>Load Temporary Add-on</b> and pick <code>extension/manifest.json</code>. Allow it on the three sites.</li>
+<li>In <b>My Pet</b> press <b>Copy pairing code</b>, paste it into the extension and save.</li></ol></li>
+<li><h2>Make it personal</h2>
+<p>Press <b>Copy prompt</b>, paste it into your AI agent, read the file it writes, then add it here.</p>
+<img class="shot" src="img/panel-about.png" alt="The About you section with a profile loaded"></li>
+<li><h2>Try it</h2>
+<p>Press <b>Test an announcement</b>. Then set <b>away time</b> to 1 minute, ask your agent to do something that needs permission, and leave the mouse and keyboard alone. Come back and listen.</p></li>
+</ol>
+<h2>If something is off</h2>
+<h3>No sound</h3><p>Check <b>Speak out loud</b>, that a voice shows <b>In use</b>, and that Do Not Disturb is off.</p>
+<h3>An agent is never announced</h3><p>Press <b>Connect</b> for it and restart it.</p>
+<h3>Nothing when you come back</h3><p>You must be idle for longer than the away time first. On Wayland, install <code>swayidle</code>.</p>
+<h3>"Go to Terminal" picks the wrong window</h3><p>This can happen inside tmux, or when one terminal process owns several windows.</p>
+<p><a href="https://github.com/aayusharyaiam/Nudgepet/issues">Report a problem</a></p>
+</main>
+<footer class="wrap">Free and open source under AGPL-3.0. Built on <a href="https://github.com/rullerzhou-afk/clawd-on-desk">Clawd on Desk</a> by rullerzhou-afk and contributors.</footer>
+</body>
+</html>

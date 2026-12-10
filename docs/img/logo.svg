@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6d5dfc"/><stop offset="1" stop-color="#3b2fb5"/></linearGradient></defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <g stroke="#2b2320" stroke-width="14" stroke-linejoin="round" stroke-linecap="round">
+    <!-- ears -->
+    <path d="M100 250L108 96L222 170Z" fill="#f4a259"/><path d="M392 250L384 96L270 170Z" fill="#f4a259"/>
+    <path d="M128 200L132 134L184 170Z" fill="#f2a7ad" stroke="none"/><path d="M364 200L360 134L308 170Z" fill="#f2a7ad" stroke="none"/>
+    <!-- head peeking up from the bottom edge -->
+    <path d="M246 140C392 140 436 232 424 312C412 408 340 440 246 440C152 440 80 408 68 312C56 232 100 140 246 140Z" fill="#f4a259"/>
+    <path d="M222 172L226 204M246 164V208M270 172L266 204" stroke="#c46f27" stroke-width="15" fill="none"/>
+    <ellipse cx="246" cy="368" rx="86" ry="58" fill="#fde8cf" stroke="none"/>
+    <circle cx="172" cy="274" r="42" fill="#fff"/><circle cx="320" cy="274" r="42" fill="#fff"/>
+    <g fill="#2b2320" stroke="none"><circle cx="186" cy="270" r="25"/><circle cx="334" cy="270" r="25"/></g>
+    <g fill="#fff" stroke="none"><circle cx="195" cy="259" r="9"/><circle cx="343" cy="259" r="9"/></g>
+    <path d="M222 336H270L246 362Z" fill="#2b2320"/>
+    <path d="M210 380Q228 402 246 380Q264 402 282 380" fill="none" stroke-width="12"/>
+  </g>
+  <!-- the nudge -->
+  <g>
+    <circle cx="408" cy="112" r="68" fill="#ff4d6d" stroke="#fff" stroke-width="14"/>
+    <rect x="397" y="70" width="22" height="54" rx="11" fill="#fff"/><circle cx="408" cy="148" r="13" fill="#fff"/>
+  </g>
+</svg>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nudgepet: a desktop pet that tells you when AI needs you</title>
+<meta name="description" content="Nudgepet is a free desktop pet that speaks up when an AI agent needs your permission.">
+<link rel="icon" href="img/logo.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap"><img src="img/logo.svg" alt=""><b>Nudgepet</b>
+<a href="index.html">Home</a><a href="guide.html">Beginner's guide</a><a href="privacy.html">Privacy</a><a href="https://github.com/aayusharyaiam/Nudgepet">GitHub</a></header>
+<main class="wrap">
+
+<section class="hero">
+<h1>Your AI agent is waiting.<br>Your pet noticed.</h1>
+<p class="lead">Nudgepet says which app needs your permission. If you had walked away, it tells you how long it waited, and it is not shy about it.</p>
+<a class="button" href="https://github.com/aayusharyaiam/Nudgepet/releases">Download</a><a class="button alt" href="guide.html">Beginner's guide</a>
+<div class="demo"><img src="img/popup.png" width="300" alt="A small Allow or Deny popup for the command npm install"><img src="img/mochi-cat.svg" width="170" height="170" alt="Mochi, an orange cat"></div>
+<div class="demo"><img src="img/speech.png" width="300" alt="Speech bubble: 47 minutes, Sam. Claude Code waited so long it considered a career change."></div>
+</section>
+<h2>What it does</h2>
+<div class="grid">
+<div class="card"><h3>Speaks up</h3>"Claude Code needs you." In a natural female or male voice made on your own computer.</div>
+<div class="card"><h3>Waits for you</h3>Touch the mouse or keyboard after being away and it tells you what you missed.</div>
+<div class="card"><h3>Allow or deny</h3>A small popup sits right beside the pet for agents that support it.</div>
+<div class="card"><h3>Knows you</h3>Give it a profile written by your own AI agent for personal teasing. It stays on your computer.</div>
+</div>
+<h2>Meet the pets</h2>
+<p>Their eyes follow your mouse. Click for love, double-click to annoy, drag to make dizzy.</p>
+<div class="grid pets">
+<div class="card"><img src="img/mochi-cat-happy.svg" alt=""><br>Mochi</div>
+<div class="card"><img src="img/biscuit-dog.svg" alt=""><br>Biscuit</div>
+<div class="card"><img src="img/side-eye-shiba.svg" alt=""><br>Side-Eye Shiba</div>
+<div class="card"><img src="img/teary-cat.svg" alt=""><br>Teary Cat</div>
+</div>
+<div class="grid pets">
+<div class="card"><img src="img/alert.svg" alt=""><br>Needs you</div>
+<div class="card"><img src="img/love.svg" alt=""><br>Clicked</div>
+<div class="card"><img src="img/annoyed.svg" alt=""><br>Annoyed</div>
+<div class="card"><img src="img/sleeping.svg" alt=""><br>Asleep</div>
+</div>
+<h2>Works with</h2>
+<div class="scroll"><table>
+<tr><th>Agent</th><th>How well</th></tr>
+<tr><td>Claude Code</td><td>Announces every permission request</td></tr>
+<tr><td>Codex CLI</td><td>Announces; in "auto" mode you answer inside Codex</td></tr>
+<tr><td>OpenCode</td><td>Announces, with Allow and Deny</td></tr>
+<tr><td>Cursor</td><td>A guess: "might be waiting" after 60 seconds</td></tr>
+<tr><td>Antigravity and other desktop apps</td><td>When the app posts a notification asking for approval</td></tr>
+<tr><td>Claude, ChatGPT, Gemini in a browser</td><td>With the browser extension (new, not yet tried on the live sites)</td></tr>
+</table></div>
+<h2>Download</h2>
+<p>Get the files from the <a href="https://github.com/aayusharyaiam/Nudgepet/releases">releases page</a>.</p>
+<div class="grid">
+<div class="card"><h3>Windows</h3><code>Nudgepet-Setup-…-x64.exe</code><br>New, and not yet tried on a real PC.</div>
+<div class="card"><h3>Ubuntu, Debian, Mint</h3><code>Nudgepet-…-amd64.deb</code></div>
+<div class="card"><h3>Any Linux</h3><code>.AppImage</code>, or the one-line installer in the <a href="guide.html#linux">guide</a>.</div>
+<div class="card"><h3>Arch</h3>Use the <a href="guide.html#linux">PKGBUILD</a>.</div>
+</div>
+</main>
+<footer class="wrap">Free and open source under AGPL-3.0. Built on <a href="https://github.com/rullerzhou-afk/clawd-on-desk">Clawd on Desk</a> by rullerzhou-afk and contributors.</footer>
+</body>
+</html>

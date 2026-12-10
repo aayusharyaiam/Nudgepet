@@ -1,0 +1,26 @@
+:root{--bg:#faf8ff;--card:#fff;--ink:#1d1a2b;--soft:#5c5873;--line:#e6e2f4;--brand:#5546e0;--code:#f1eefc;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#13111d;--card:#1c1929;--ink:#eeecf8;--soft:#aaa5c2;--line:#2e2a42;--brand:#9b8fff;--code:#252137}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+a{color:var(--brand)}
+header.wrap{display:flex;align-items:center;gap:10px;padding-top:18px;padding-bottom:18px;flex-wrap:wrap}
+header img{width:36px;height:36px}header b{margin-right:auto;font-size:20px}header a{text-decoration:none;margin-left:14px}
+h1{font-size:clamp(30px,6vw,52px);line-height:1.1;margin:.4em 0}h2{font-size:28px;margin:2em 0 .5em}h3{margin:1.4em 0 .3em}
+.lead{font-size:20px;color:var(--soft);max-width:640px}
+.hero{text-align:center;padding:30px 0 10px}.hero .lead{margin:0 auto 24px}
+.button{display:inline-block;background:var(--brand);color:var(--bg);padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:600;margin:6px}
+.button.alt{background:transparent;color:var(--brand);border:2px solid var(--brand)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.card h3{margin-top:0}
+.grid+.grid{margin-top:16px}.pets{text-align:center}.pets img{width:140px;height:140px}
+.demo{display:flex;gap:24px;align-items:flex-end;justify-content:center;flex-wrap:wrap;margin:30px 0}
+.demo img{max-width:100%;height:auto}
+.shot{display:block;max-width:560px;width:100%;margin:14px 0;border:1px solid var(--line);border-radius:12px;background:#fff}
+pre{background:var(--code);padding:14px 16px;border-radius:12px;overflow-x:auto;font-size:14px}
+code{background:var(--code);padding:1px 6px;border-radius:6px;font-size:.9em}pre code{padding:0;background:none}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+.steps>li{margin:0 0 34px}
+.note{border-left:4px solid var(--brand);background:var(--card);padding:10px 16px;border-radius:0 10px 10px 0}
+footer.wrap{color:var(--soft);font-size:14px;border-top:1px solid var(--line);margin-top:60px;padding-top:20px;padding-bottom:40px}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy: Nudgepet</title>
+<meta name="description" content="Nudgepet is a free desktop pet that speaks up when an AI agent needs your permission.">
+<link rel="icon" href="img/logo.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap"><img src="img/logo.svg" alt=""><b>Nudgepet</b>
+<a href="index.html">Home</a><a href="guide.html">Beginner's guide</a><a href="privacy.html">Privacy</a><a href="https://github.com/aayusharyaiam/Nudgepet">GitHub</a></header>
+<main class="wrap">
+
+<h1>Privacy</h1>
+<p class="lead">Nudgepet has no account, no analytics and no server of its own.</p>
+<h2>The desktop app</h2>
+<ul><li>It notices only whether you are idle or active, never what you type.</li>
+<li>Your profile file is stored on your computer and is not sent anywhere.</li>
+<li>If notification watching is on, it checks desktop notifications and keeps only approval requests from agent apps. You can turn this off.</li>
+<li>It downloads the voice you choose from Hugging Face, and checks GitHub for updates.</li>
+<li>Remote approval features inherited from Clawd on Desk, such as Telegram, send data only if you set them up.</li></ul>
+<h2>The browser extension</h2>
+<ul><li>It runs only on claude.ai, chatgpt.com and gemini.google.com.</li>
+<li>It looks for an Allow or Deny prompt and sends the site's name and "waiting" or "resolved" to the app on your own computer (127.0.0.1).</li>
+<li>It does not read out, store or send any page text, and collects no data.</li>
+<li>It stores your pairing code and which tabs are waiting, inside your browser.</li></ul>
+<h2>Questions</h2><p><a href="https://github.com/aayusharyaiam/Nudgepet/issues">Open an issue</a>.</p>
+</main>
+<footer class="wrap">Free and open source under AGPL-3.0. Built on <a href="https://github.com/rullerzhou-afk/clawd-on-desk">Clawd on Desk</a> by rullerzhou-afk and contributors.</footer>
+</body>
+</html>
