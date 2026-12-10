@@ -32,3 +32,7 @@ button.button{border:0;cursor:pointer;font:inherit;font-weight:600;justify-self:
 .trap{position:absolute;left:-9999px}
 #status.ok{color:var(--brand)}#status.bad{color:#d1365a}
 .support{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:16px;margin-top:48px}
+.sponsor-card{max-width:100%;border:0}
+
+.sponsor-card { box-sizing: border-box; height: 150px; padding: 14px; background: #fff; border-radius: 12px; }
+@media (max-width: 640px) { .sponsor-card { height: 230px; } }
