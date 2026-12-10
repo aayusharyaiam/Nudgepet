@@ -15,6 +15,10 @@ you, a little sarcastically, how long it waited while you were gone.
 **[Downloads](https://github.com/aayusharyaiam/Nudgepet/releases)** ·
 **[Setup details and limits](NUDGEPET.md)**
 
+## Support
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/M7W22C5JNI)
+
 ## Run from source
 
     git clone https://github.com/aayusharyaiam/Nudgepet.git && cd Nudgepet
