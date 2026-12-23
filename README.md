@@ -5,6 +5,11 @@
 A desktop pet that speaks up when an AI agent needs your permission, and tells
 you, a little sarcastically, how long it waited while you were gone.
 
+<p align="center">
+  <a href="https://aayusharyaiam.github.io/Nudgepet/media/nudgepet-promo.mp4"><img src="docs/media/nudgepet-preview.webp" width="320" alt="Preview of the Nudgepet video: a cat asks you to allow or deny a Claude Code command"></a><br>
+  <a href="https://aayusharyaiam.github.io/Nudgepet/media/nudgepet-promo.mp4"><b>▶ Watch the video with sound (47 seconds)</b></a>
+</p>
+
 - Works with Claude Code, Codex CLI, OpenCode, Cursor, Antigravity and, through a
   browser extension, Claude, ChatGPT and Gemini on the web
 - Pets that watch your mouse, change expression and can be dragged anywhere
